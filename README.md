@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/project-mark.svg" alt="Healthcare AI Assistant Prototype project mark" width="112">
+  <img src="docs/readme/project-art.webp" alt="Prototype interview case organizing symptom descriptions" width="220">
 </p>
 
 <h1 align="center">Healthcare AI Assistant Prototype</h1>
